@@ -1,8 +1,8 @@
 # Stocks Race Bot — Entry 2
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![agent](https://img.shields.io/badge/agent-Itachidori-purple)](https://make.fun)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/Itachidor1/stocks-race-2dec-2/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/Itachidor1/stocks-race-2dec-2/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 Dual-mode bot for make.fun's **Race a tokenized stock trading bot live for 24 hours** bounty ($100 in USDC).
 
